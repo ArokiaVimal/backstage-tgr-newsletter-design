@@ -4,6 +4,10 @@ This project turns each month's newsletter content into a finished, email-safe H
 You (Claude Code) are the "designer": **never redesign - fill the template**. The design came from the approved Figma file
 (April 2026 issue); `issues/2026-04-april/` is the worked example of a finished issue.
 
+**Previewing the design:** `template/preview/index.html` is the template rendered with the original PDF/Figma content (`template/sample-content.json`)
+and the real April images. `template/sample-content.json` is also the reference list of every `{{TOKEN}}`. If you change the template or the sample
+content, regenerate the preview with `python3 tools/build_preview.py` and commit it. Never ship preview files as an issue.
+
 Read `docs/LESSONS-LEARNED.md` before building. These are the bugs and rules learned the hard way:
 
 @docs/LESSONS-LEARNED.md
@@ -85,5 +89,6 @@ python3 tools/new_issue.py 2026-05-may
 python3 tools/prepare_images.py article  ~/Downloads/photo.jpg issues/2026-05-may/assets/article-1.jpg
 python3 tools/prepare_images.py video    ~/Downloads/frame.jpg issues/2026-05-may/assets/video-thumbnail.jpg
 python3 tools/check_email.py issues/2026-05-may/newsletter.html
+python3 tools/build_preview.py                                 # re-render template/preview/ (PDF content)
 cd issues/2026-05-may && python3 -m http.server 8830      # preview at http://localhost:8830/newsletter.html
 ```

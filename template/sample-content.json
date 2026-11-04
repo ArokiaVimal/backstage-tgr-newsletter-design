@@ -1,0 +1,44 @@
+{
+  "_about": "Real content from the original Figma/PDF design (April 2026 issue). Used by tools/build_preview.py to render template/preview/. It also documents every {{TOKEN}} in the template. Values are HTML (use &rsquo; &mdash; <strong>).",
+
+  "ISSUE_TITLE": "The Green Room Newsletter | April 2026",
+  "PREHEADER": "Why the smartest events are often the simplest, plus a free guide comparing Cvent and Zoho Backstage.",
+  "MONTH_YEAR": "April 2026",
+  "HEADLINE": "The Hidden Cost Of Overengineering Events",
+
+  "GREETING": "Hi There,",
+  "PARAGRAPHS": [
+    "Across industries, teams are prioritizing speed and flexibility over complex workflows. In our previous newsletter, we explored this thought process through the lens of vibe coding your event tech, and why choosing an event software solution might still be the smarter path.",
+    "Increasingly, organizers ask if their tools, workflows, integrations, and production layers truly improve the event experience or simply make execution harder.",
+    "For years, complexity has often been mistaken for sophistication. Larger tech stacks and feature-heavy setups look impressive (at least on paper), but do they translate into better outcomes for attendees, sponsors, and organizers?",
+    "In many cases, <strong>overengineering creates friction:</strong> slower decision-making, operational strain, long setup times, and experiences that feel more complicated than memorable. That&rsquo;s why sometimes the smartest events aren&rsquo;t the ones with more moving parts, but the ones designed with clarity and purpose.",
+    "With that in mind, we&rsquo;ve included our ebook comparing <strong>Cvent and Zoho Backstage</strong>, a practical look at how modern event teams can choose technology that simplifies execution instead of adding to the friction."
+  ],
+
+  "VIDEO_HEADING": "And to see it in action, take a look at how THG Ingenuity runs 30+ global events with Zoho Backstage.",
+  "VIDEO_URL": "#",
+  "VIDEO_IMAGE_ALT": "Watch: Natalie Jones, Head of Systems and Processes at THG Ingenuity, on running 30+ global events with Zoho Backstage",
+
+  "SECTION_HEADING": "From the event floor",
+  "ARTICLE_1_URL": "#",
+  "ARTICLE_1_IMAGE_ALT": "People collaborating around a table to plan an event",
+  "ARTICLE_1_TEXT": "Managing an event often means balancing multiple vendors, tools, timelines, and unexpected changes. This article explores common event management challenges and practical ways to solve them through better planning, clearer processes, and smarter systems.",
+  "ARTICLE_1_LINK_TEXT": "Solve common event management challenges",
+  "ARTICLE_2_URL": "#",
+  "ARTICLE_2_IMAGE_ALT": "A person pointing at a phone and laptop during an event registration discussion",
+  "ARTICLE_2_TEXT": "Registration is often the first impression attendees have of your event&mdash;and one of the easiest places for friction to appear. This article breaks down how event management software can simplify sign-ups, reduce drop-offs, and create a smoother experience from day one.",
+  "ARTICLE_2_LINK_TEXT": "Streamline event registration with event software",
+
+  "EBOOK_HEADING": "Choosing the right event platform matters",
+  "LOGO_LEFT_ALT": "Cvent",
+  "LOGO_RIGHT_ALT": "Zoho Backstage",
+  "EBOOK_URL": "#",
+  "EBOOK_IMAGE_ALT": "A hand choosing between a wooden block with a green check and one with a red cross",
+  "EBOOK_BODY": "The software behind your event can shape everything from registration and attendee experience to internal workflows and post-event reporting. The right choice is about choosing an event platform that suits your exact event needs.<br>\n                        In this free guide, we compare Cvent and Zoho Backstage to help you evaluate usability, flexibility, scalability, and overall fit for modern event teams.",
+  "EBOOK_BUTTON_TEXT": "Download the comparison guide &#8595;",
+
+  "CLOSING_PARAGRAPH": "When simplicity leads the way, teams achieve smoother execution, stronger collaboration, and experiences that feel effortless. It&rsquo;s a principle we&rsquo;ve seen in action at scale through Zoholics&mdash;the one we&rsquo;ll explore further in the next edition of The Green Room Newsletter. Stay tuned!",
+  "SIGNOFF_LINE": "See you behind the scenes,",
+  "SIGNOFF_NAME": "The Zoho Backstage Team",
+  "COPYRIGHT_YEAR": "2026"
+}

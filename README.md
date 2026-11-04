@@ -19,6 +19,14 @@ Give Claude Code the month's content and it builds the newsletter in this exact 
 4. Review what Claude shows you (screenshots, the list of missing links/images), answer or send the missing pieces, and ask for changes in plain words ("make the second article link say ...", "swap the ebook image").
 5. Open `issues/<month>/newsletter.html` through Claude's preview (or `python3 -m http.server` in that folder) to review.
 
+### Just want to see the design?
+
+Open **`template/preview/index.html`** - the template filled with the real content and images from the original design (the April 2026 PDF/Figma file).
+`template/preview/index-live-hero.html` shows the same content with the default live-text hero that new issues use.
+```bash
+cd template/preview && python3 -m http.server 8800     # then open http://localhost:8800/index.html
+```
+
 ## What to prepare each month
 
 | Needed | Notes |
@@ -42,8 +50,10 @@ README.md                  this file
 docs/LESSONS-LEARNED.md    every email bug and rule we learned (read before changing the template)
 content/CONTENT-TEMPLATE.md  how to write/paste the monthly content
 template/                  the locked design: tgr-newsletter-template.html + static assets
+  sample-content.json      the original PDF content; documents every {{TOKEN}}
+  preview/                 ready-to-view preview of the design with the PDF content (generated)
 issues/                    one folder per month  (newsletter.html + assets/ + content.md)
-tools/                     new_issue.py, prepare_images.py, check_email.py, publish_urls.py, extract_text.py
+tools/                     new_issue.py, prepare_images.py, check_email.py, build_preview.py, publish_urls.py, extract_text.py
 ```
 
 ## Review checklist before sending
